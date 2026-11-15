@@ -58,8 +58,14 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 
  - week 9, refractoring code from week 8 and created a function that readfile, cleanfile, summarise and all call all the functions together
 
+ - week 10, GeoPandas loaded, checked, joined and mapped
+
  ## Summary_Month 01
  Completed Weeks 1–4: Defined the project brief and documented dataset sources, downloaded and explored the data, prepared and quality-checked spatial datasets, and conducted the first spatial analysis, validating the results through four checks.
 
  ## Summary_Month 02
  Completed Weeks 5–9: Set up the Python environment, configured the project using uv and pandas, developed ward-level data analysis and classification scripts, created functions to inspect data and calculate summary statistics, and refactored the code into reusable functions for reading, cleaning, and summarizing data.
+
+##  Month 03 Geospatial Python Automation
+- week 10, GeoPandas loaded, checked, joined and mapped my make_map.py in code
+
