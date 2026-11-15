@@ -1,22 +1,14 @@
-import pandas as pd
+import pandas as pd 
 import geopandas as gpd
 
-# Read the new CSV file with longitude and latitude
-table = pd.read_csv(
-    "Data/raw/Health_Facilities_longitude_latitude.csv"
-)
+table = pd.read_csv("data/raw/Health_Facilities.csv")
+print(table.head(3))
 
-# Convert CSV to point features
 facilities = gpd.GeoDataFrame(
-    table,
-    geometry=gpd.points_from_xy(
-        table["longitude"],
-        table["latitude"]
-    ),
-    crs="EPSG:4326"
+    table, geometry=gpd.points_from_xy(table["longitude"], table["latitude"]), crs="EPSG:4326"
 )
+print(facilities.head(3))
+print(facilities.crs)
 
-# Display results
-print(facilities.head())
-print("Rows and columns:", facilities.shape)
-print("CRS:", facilities.crs)
+facilities.to_file("data/processed/facilities.gpkg", layer="facilities")
+print("saved", len(facilities), "facilities")

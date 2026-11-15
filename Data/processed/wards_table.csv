@@ -1,0 +1,68 @@
+PROVINCE,DISTRICT,TEHSIL,UC,UC_C,Flood,Area,TOWN,U_R,PROVINCE_C,DISTRICT_C,TEHSIL_C,UC_NAME,Data_Sourc,Level,School,New_Name,Shape_Leng,Shape_Area,Within_7km_H_Sites,wards_name,ward_name
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Ali Wala,600133,,0.0,,,6,607,60702,Ali Wala,PCO,2,0.0,,0.09150462555,0.00047778192,Yes,Ali Wala,Ali Wala
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Ali Wala,600133,,0.0,,,6,607,60702,Ali Wala,PCO,2,0.0,,0.26727038511,0.00327539,Yes,Ali Wala,Ali Wala
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Bahadar Garh,600134,,0.0,,,6,607,60702,Bahadar Garh,PCO,2,0.0,,0.92670875104,0.02471522431,Yes,Bahadar Garh,Bahadar Garh
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Barthi,600128,,0.0,,,6,607,60701,Barthi,PCO,,0.0,,0.19897049348,0.00182210384,Yes,Barthi,Barthi
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Barthi,600128,,0.0,,,6,607,60701,Barthi,PCO,,0.0,,2.11784028357,0.14337421874,Yes,Barthi,Barthi
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Basti Fauja,600135,,0.0,,,6,607,60702,Basti Fauja,PCO,2,0.0,,0.54548251827,0.00704181675,Yes,Basti Fauja,Basti Fauja
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Basti Malana,600136,,0.0,,,6,607,60702,Basti Malana,PCO,2,0.0,,0.52787555205,0.00756628314,Yes,Basti Malana,Basti Malana
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Chabri,600137,,0.0,,,6,607,60702,Chabri,PCO,2,0.0,,0.14535873398,0.00088658836,Yes,Chabri,Chabri
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Chabri,600137,,0.0,,,6,607,60702,Chabri,PCO,2,0.0,,0.23543954907,0.00243183631,Yes,Chabri,Chabri
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Chorota,600138,,0.0,,,6,607,60702,Chorota,PCO,2,0.0,,0.26981667809,0.00272263656,Yes,Chorota,Chorota
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Choti Bala,600139,,0.0,,,6,607,60702,Choti Bala,PCO,,0.0,,0.4656641997,0.00762410122,Yes,Choti Bala,Choti Bala
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Choti Bala,600139,,0.0,,,6,607,60702,Choti Bala,PCO,,0.0,,0.9367303159,0.03176660438,Yes,Choti Bala,Choti Bala
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Choti Zareen,600140,,0.0,,,6,607,60702,Choti Zareen,PCO,,0.0,,0.94753643879,0.0186541178,Yes,Choti Zareen,Choti Zareen
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,D.j.k Gharbi,600141,,0.0,,,6,607,60702,D.j.k Gharbi,PCO,,0.0,,0.44264327805,0.00716320101,Yes,D.j.k Gharbi,D.j.k Gharbi
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Drahma,600142,,0.0,,,6,607,60702,Drahma,PCO,2,0.0,,0.08778223488,0.00046370477,Yes,Drahma,Drahma
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Drahma,600142,,0.0,,,6,607,60702,Drahma,PCO,2,0.0,,0.25032796339,0.00355527126,Yes,Drahma,Drahma
+Punjab,Dera Ghazi Khan,Taunsa,Fateh Khan,600168,,0.0,,,6,607,60703,Fateh Khan,PCO,2,0.0,,0.60808414199,0.01121726288,Yes,Fateh Khan,Fateh Khan
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Fazila Kach,600129,,0.0,,,6,607,60701,Fazila Kach,PCO,,0.0,,0.40263825908,0.00759982845,Yes,Fazila Kach,Fazila Kach
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Fazila Kach,600129,,0.0,,,6,607,60701,Fazila Kach,PCO,,0.0,,1.3821277288,0.04622285208,Yes,Fazila Kach,Fazila Kach
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Gadai,600143,,0.0,,,6,607,60702,Gadai,PCO,2,0.0,,0.49455480322,0.00922861024,Yes,Gadai,Gadai
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Ghousabad,600144,,0.0,,,6,607,60702,Ghousabad,PCO,1,0.0,,0.76136179918,0.01988478278,Yes,Ghousabad,Ghousabad
+Punjab,Dera Ghazi Khan,Taunsa,Hairosharqi,600169,,0.0,,,6,607,60703,Hairosharqi,PCO,2,0.0,,0.8616772021,0.03108605255,Yes,Hairosharqi,Hairosharqi
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Haji Ghazi Gharbi,600145,,0.0,,,6,607,60702,Haji Ghazi Gharbi,PCO,1,0.0,,0.52964264344,0.01043347877,Yes,Haji Ghazi Gharbi,Haji Ghazi Gharbi
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Jakar Imam Shah,600146,,0.0,,,6,607,60702,Jakar Imam Shah,PCO,1,0.0,,0.88153374,0.017386467,Yes,Jakar Imam Shah,Jakar Imam Shah
+Punjab,Dera Ghazi Khan,Taunsa,Jallowali,600170,,0.0,,,6,607,60703,Jallowali,PCO,1,0.0,,1.08089571524,0.02815121505,Yes,Jallowali,Jallowali
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Jhok Utra,600147,,0.0,,,6,607,60702,Jhok Utra,PCO,2,0.0,,0.33160037194,0.00416811195,Yes,Jhok Utra,Jhok Utra
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kala,600148,,0.0,,,6,607,60702,Kala,PCO,2,0.0,,0.46765437878,0.0077497975,Yes,Kala,Kala
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Khakhi,600149,,0.0,,,6,607,60702,Khakhi,PCO,2,0.0,,0.29630073614,0.00433490696,Yes,Khakhi,Khakhi
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Chhutta,600150,,0.0,,,6,607,60702,Kot Chhutta,PCO,2,0.0,,0.23013646943,0.0028874611,Yes,Kot Chhutta,Kot Chhutta
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Haibat,600151,,0.0,,,6,607,60702,Kot Haibat,PCO,2,0.0,,0.47011324861,0.00828128566,Yes,Kot Haibat,Kot Haibat
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Mubarak,600152,,0.0,,,6,607,60702,Kot Mubarak,PCO,2,0.0,,0.3051284833,0.00357177423,Yes,Kot Mubarak,Kot Mubarak
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Mubarak,600152,,0.0,,,6,607,60702,Kot Mubarak,PCO,2,0.0,,0.1921289924,0.00129690633,Yes,Kot Mubarak,Kot Mubarak
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Kot Mubarak,600152,,0.0,,,6,607,60702,Kot Mubarak,PCO,2,0.0,,0.2396556289,0.00219060318,Yes,Kot Mubarak,Kot Mubarak
+Punjab,Dera Ghazi Khan,Taunsa,Kot Qaisarani,600171,,0.0,,,6,607,60703,Kot Qaisarani,PCO,,0.0,,0.65533495029,0.02072195194,Yes,Kot Qaisarani,Kot Qaisarani
+Punjab,Dera Ghazi Khan,Taunsa,Lakhani,600172,,0.0,,,6,607,60703,Lakhani,PCO,2,0.0,,0.65995429297,0.02161400816,Yes,Lakhani,Lakhani
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Mahmori,600153,,0.0,,,6,607,60702,Mahmori,PCO,,0.0,,0.50155318331,0.00974821586,Yes,Mahmori,Mahmori
+Punjab,Dera Ghazi Khan,Taunsa,Makwal Kalan,600173,,0.0,,,6,607,60703,Makwal Kalan,PCO,,0.0,,0.47299884901,0.00789817272,Yes,Makwal Kalan,Makwal Kalan
+Punjab,Dera Ghazi Khan,Taunsa,Makwal Kalan,600173,,0.0,,,6,607,60703,Makwal Kalan,PCO,1,0.0,,0.98613742143,0.02932600603,Yes,Makwal Kalan,Makwal Kalan
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Mana Ahmadani,600154,,0.0,,,6,607,60702,Mana Ahmadani,PCO,2,0.0,,0.6564216214,0.0115644297,Yes,Mana Ahmadani,Mana Ahmadani
+Punjab,Dera Ghazi Khan,Taunsa,Mangrotha,600174,,0.0,,,6,607,60703,Mangrotha,PCO,,0.0,,0.62990695806,0.01718545665,Yes,Mangrotha,Mangrotha
+Punjab,Dera Ghazi Khan,Taunsa,Morjhangi,600175,,0.0,,,6,607,60703,Morjhangi,PCO,2,0.0,,0.40849781487,0.00716245522,Yes,Morjhangi,Morjhangi
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Mubarki,600130,,0.0,,,6,607,60701,Mubarki,PCO,,0.0,,2.12798676774,0.11660827858,Yes,Mubarki,Mubarki
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Mutfariq Chahan,600155,,0.0,,,6,607,60702,Mutfariq Chahan,PCO,,0.0,,0.47060708456,0.00982333431,Yes,Mutfariq Chahan,Mutfariq Chahan
+Punjab,Dera Ghazi Khan,Taunsa,Narri Shumali,600176,,0.0,,,6,607,60703,Narri Shumali,PCO,2,0.0,,0.56737491965,0.01752167699,Yes,Narri Shumali,Narri Shumali
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Nautak,600156,,0.0,,,6,607,60702,Nautak,PCO,2,0.0,,0.09803129094,0.00049279456,Yes,Nautak,Nautak
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Nautak,600156,,0.0,,,6,607,60702,Nautak,PCO,2,0.0,,0.45538152636,0.00734726554,Yes,Nautak,Nautak
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Nawan,600157,,0.0,,,6,607,60702,Nawan,PCO,,0.0,,0.24339206536,0.00386246591,Yes,Nawan,Nawan
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Nawan,600157,,0.0,,,6,607,60702,Nawan,PCO,,0.0,,0.49655121451,0.00921361773,Yes,Nawan,Nawan
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Paigan,600158,,0.0,,,6,607,60702,Paigan,PCO,2,0.0,,0.33007736464,0.00527784247,Yes,Paigan,Paigan
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Pir Adil,600159,,0.0,,,6,607,60702,Pir Adil,PCO,2,0.0,,0.09373687503,0.00057519497,Yes,Pir Adil,Pir Adil
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Pir Adil,600159,,0.0,,,6,607,60702,Pir Adil,PCO,1,0.0,,0.3068553863,0.00301737253,Yes,Pir Adil,Pir Adil
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Pir Adil,600159,,0.0,,,6,607,60702,Pir Adil,PCO,2,0.0,,0.11924902171,0.00082033952,Yes,Pir Adil,Pir Adil
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Pir Adil,600159,,0.0,,,6,607,60702,Pir Adil,PCO,2,0.0,,0.16892117229,0.00095141572,Yes,Pir Adil,Pir Adil
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Ranman,600160,,0.0,,,6,607,60702,Ranman,PCO,1,0.0,,0.27107302197,0.00212514352,Yes,Ranman,Ranman
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Ranman,600160,,0.0,,,6,607,60702,Ranman,PCO,2,0.0,,0.38611881967,0.00561502714,Yes,Ranman,Ranman
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Sakhi Sarwar,600161,,0.0,,,6,607,60702,Sakhi Sarwar,PCO,,0.0,,0.42819429462,0.00961546557,Yes,Sakhi Sarwar,Sakhi Sarwar
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Shadan Lund,600162,,0.0,,,6,607,60702,Shadan Lund,PCO,2,0.0,,0.42188307968,0.00726312137,Yes,Shadan Lund,Shadan Lund
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Shah Sadar Din,600163,,0.0,,,6,607,60702,Shah Sadar Din,PCO,1,0.0,,0.70034033332,0.0126161336,Yes,Shah Sadar Din,Shah Sadar Din
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Smena,600164,,0.0,,,6,607,60702,Smena,PCO,1,0.0,,0.56369293214,0.01311390982,Yes,Smena,Smena
+Punjab,Dera Ghazi Khan,Taunsa,Sokar,600177,,0.0,,,6,607,60703,Sokar,PCO,2,0.0,,1.09099728744,0.03128014414,Yes,Sokar,Sokar
+Punjab,Dera Ghazi Khan,Taunsa,Tibi Qaisarani,600178,,0.0,,,6,607,60703,Tibi Qaisarani,PCO,2,0.0,,0.78721479521,0.01456129759,Yes,Tibi Qaisarani,Tibi Qaisarani
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Tuman Leghari,600131,,0.0,,,6,607,60701,Tuman Leghari,PCO,,0.0,,1.78044414686,0.1521262595,Yes,Tuman Leghari,Tuman Leghari
+Punjab,Dera Ghazi Khan,De-excluded Area D.g Khan,Tuman Qaisrani,600132,,0.0,,,6,607,60701,Tuman Qaisrani,PCO,,0.0,,0.90193701757,0.03950560344,Yes,Tuman Qaisrani,Tuman Qaisrani
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Unknown_2,600165,,0.0,,,6,607,60702,Unknown_2,PCO,2,0.0,,0.06806516806,0.00015311939,Yes,Unknown_2,Unknown_2
+Punjab,Dera Ghazi Khan,Taunsa,Veho Wa,600179,,0.0,,,6,607,60703,Veho Wa,PCO,2,0.0,,0.64290417977,0.01380137772,Yes,Veho Wa,Veho Wa
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Wadoor,600166,,0.0,,,6,607,60702,Wadoor,PCO,,0.0,,0.54073826953,0.01163344354,Yes,Wadoor,Wadoor
+Punjab,Dera Ghazi Khan,Dera Ghazi Khan,Yaru,600167,,0.0,,,6,607,60702,Yaru,PCO,,0.0,,0.39679673426,0.00416608909,Yes,Yaru,Yaru
