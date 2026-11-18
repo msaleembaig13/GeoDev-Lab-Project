@@ -70,5 +70,5 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 
 ##  Month 03 Geospatial Python Automation
 - week 10, GeoPandas loaded, checked, joined and mapped my make_map.py in code
-- week 11, CRS, spatial operations, facility reach, reprojection to EPSG:32631 and fix geometry 
+- week 11, CRS, spatial operations, facility reach, reprojection  and fix geometry 
 
