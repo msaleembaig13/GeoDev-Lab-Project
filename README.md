@@ -62,6 +62,8 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 
  - week 11, Reprojection, Spatial Operation and fix geometry
 
+ - week 12, inspect raster data, clipped raster, zonal statistics, NDVI and reproject raster
+
  ## Summary_Month 01
  Completed Weeks 1–4: Defined the project brief and documented dataset sources, downloaded and explored the data, prepared and quality-checked spatial datasets, and conducted the first spatial analysis, validating the results through four checks.
 
@@ -71,4 +73,4 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 ##  Month 03 Geospatial Python Automation
 - week 10, GeoPandas loaded, checked, joined and mapped my make_map.py in code
 - week 11, CRS, spatial operations, facility reach, reprojection to EPSG:32642 and fix geometry 
-
+- week 12, inspect raster data, clipped raster, zonal statistics, NDVI and reproject raster
