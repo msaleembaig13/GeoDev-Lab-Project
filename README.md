@@ -64,6 +64,8 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 
  - week 12, inspect raster data, clipped raster, zonal statistics, NDVI and reproject raster
 
+ - week 13, batch processing CSV files, coordinate validation, point geometry creation, CRS transformation, GeoPackage outputs, error handling and logging
+
  ## Summary_Month 01
  Completed Weeks 1–4: Defined the project brief and documented dataset sources, downloaded and explored the data, prepared and quality-checked spatial datasets, and conducted the first spatial analysis, validating the results through four checks.
 
@@ -74,3 +76,34 @@ Identifying wards in Dera Ghazi Khan Local Government Area, Punjab, Pakistan, lo
 - week 10, GeoPandas loaded, checked, joined and mapped my make_map.py in code
 - week 11, CRS, spatial operations, facility reach, reprojection to EPSG:32642 and fix geometry 
 - week 12, inspect raster data, clipped raster, zonal statistics, NDVI and reproject raster
+- week 13, batch processing CSV files, coordinate validation, point geometry creation, CRS transformation, GeoPackage outputs, error handling and logging
+ 
+## independent challenge
+
+###  1.  Batch Processing of Health Facilities
+datasets were processed automatically using my_batch.py. CSV coordinates were converted into point geometries, reprojected from EPSG:4326 to EPSG:32642, and saved as individual GeoPackage files.
+
+|  **LGA**  |  **Facilities Processed** |
+| --- |  --- |
+
+|  D.G Khan     |   8  |
+
+|  Layyah   |   8   |
+
+|  Muzaffargarh   |   9  |
+
+
+| **Total**  |  **25**  |
+
+
+
+
+### 2. Batch Processing Summary
+
+
+Successfully processed 3 CSV files containing 25 health facilities. Processing results were recorded in a summary CSV and log file.
+
+### 3. Error Handling and Validation
+
+A deliberate failure test using a CSV file with missing Longitude and Latitude fields was prepared to test input validation and error logging.
+

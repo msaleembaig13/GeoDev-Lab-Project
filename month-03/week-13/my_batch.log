@@ -1,0 +1,10 @@
+2026-12-03 14:30:11,569 INFO Found 3 CSV files
+2026-12-03 14:30:12,887 INFO Processed D.G Khan.csv: 8 facilities saved
+2026-12-03 14:30:12,940 INFO Processed Layyah.csv: 8 facilities saved
+2026-12-03 14:30:12,998 INFO Processed Muzaffargarh.csv: 9 facilities saved
+2026-12-03 14:30:13,001 INFO Finished 3 files in 1.43 seconds
+2026-12-03 15:15:13,354 INFO Found 3 CSV files
+2026-12-03 15:15:13,355 INFO Skipping D.G Khan.csv: output already exists
+2026-12-03 15:15:13,356 INFO Skipping Layyah.csv: output already exists
+2026-12-03 15:15:13,357 INFO Skipping Muzaffargarh.csv: output already exists
+2026-12-03 15:15:13,367 INFO Finished 3 files in 0.01 seconds
