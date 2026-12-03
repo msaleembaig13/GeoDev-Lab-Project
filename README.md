@@ -85,19 +85,10 @@ datasets were processed automatically using my_batch.py. CSV coordinates were co
 
 |  **LGA**  |  **Facilities Processed** |
 | --- |  --- |
-
 |  D.G Khan     |   8  |
-| ------: | -----|
-
 |  Layyah   |   8   |
-| -----: | -----|
-
 |  Muzaffargarh   |   9  |
-| ----: | -----|
-
-
 | **Total**  |  **25**  |
-|  -----: | -----|
 
 
 
